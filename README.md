@@ -139,17 +139,6 @@ The screenshots used in this README are stored in the `screenshots/` directory:
 └── README.md
 ```
 
----
-
-## 👤 Author
-
-Created by **[Your Name]**.
-
-- GitHub: [Your GitHub Profile](YOUR_GITHUB_PROFILE_URL)
-- Portfolio: [Your Portfolio](YOUR_PORTFOLIO_URL)
-- Contact: [Your Email](mailto:YOUR_EMAIL)
-
----
 
 <p align="center">
   <strong>⏳ ChronoMind — Make time work for you.</strong>
