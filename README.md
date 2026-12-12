@@ -1,73 +1,156 @@
-# React + TypeScript + Vite
+# ⏳ ChronoMind
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Plan smarter. Stay focused. Make every moment count.
 
-Currently, two official plugins are available:
+ChronoMind is a productivity and time-management web application designed to help users organize their schedules, manage tasks, track progress, and build consistent habits — all from one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<p align="center">
+  <a href="https://stay-on-track-3dd02.web.app/"><strong>🚀 View Live Demo</strong></a>
+</p>
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📸 Screenshots
 
-## Expanding the ESLint configuration
+Explore the main areas of ChronoMind.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Dashboard
+Get an overview of your day, task counts, completion status, streaks, and motivation hub.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+<p align="center">
+  <img src="./screenshots/dashboard.png" alt="ChronoMind dashboard" width="100%">
+</p>
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Calendar
+View your schedule and tasks in a calendar layout, with month, week, day, and agenda views.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+<p align="center">
+  <img src="./screenshots/calendar.png" alt="ChronoMind calendar" width="100%">
+</p>
+
+### Kanban Board
+Organize tasks by workflow status and keep track of what needs to be done, what is in progress, and what is completed.
+
+<p align="center">
+  <img src="./screenshots/kanban.png" alt="ChronoMind Kanban board" width="100%">
+</p>
+
+### Analytics & Progress
+Review productivity trends, time distribution, and achievements.
+
+<p align="center">
+  <img src="./screenshots/analytics.png" alt="ChronoMind analytics and progress" width="100%">
+</p>
+
+---
+
+## ✨ Features
+
+- **Dashboard overview** — See daily tasks, completed and missed tasks, and your current streak.
+- **Calendar** — Plan and review tasks using month, week, day, and agenda views.
+- **Kanban board** — Organize work across To Do, In Progress, and Completed columns.
+- **Focus mode** — Enter a focused task session directly from a task card.
+- **Analytics & progress** — Visualize completion trends and time split by category.
+- **Achievements & streaks** — Track consistency, streak shields, and productivity milestones.
+- **Motivation hub** — Keep your goals in sight with motivational content and progress indicators.
+- **Demo mode** — Explore the application's features using the demo experience.
+
+---
+
+## 🧰 Tech Stack
+
+The project is built with:
+
+- **React** — Component-based user interface
+- **TypeScript** — Static typing for more maintainable code
+- **Vite** — Development server and production build tooling
+- **Firebase Hosting** — Deployed web application
+
+---
+
+## 🚀 Run Locally
+
+### Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Move into the project directory:
+
+   ```bash
+   cd chronomind
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL printed in your terminal (Vite commonly uses `http://localhost:5173`).
+
+### Production build
+
+```bash
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+To preview the production build locally:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run preview
 ```
+
+---
+
+## 🌐 Live Demo
+
+Try ChronoMind here:
+
+**[https://stay-on-track-3dd02.web.app/](https://stay-on-track-3dd02.web.app/)**
+
+---
+
+## 📁 Repository Screenshots
+
+The screenshots used in this README are stored in the `screenshots/` directory:
+
+```text
+.
+├── screenshots/
+│   ├── dashboard.png
+│   ├── calendar.png
+│   ├── kanban.png
+│   └── analytics.png
+└── README.md
+```
+
+---
+
+## 👤 Author
+
+Created by **[Your Name]**.
+
+- GitHub: [Your GitHub Profile](YOUR_GITHUB_PROFILE_URL)
+- Portfolio: [Your Portfolio](YOUR_PORTFOLIO_URL)
+- Contact: [Your Email](mailto:YOUR_EMAIL)
+
+---
+
+<p align="center">
+  <strong>⏳ ChronoMind — Make time work for you.</strong>
+</p>
